@@ -1,0 +1,15 @@
+section#home{
+    background-image: url('https://www.pexels.com/pt-br/video/33500304/');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+}
+
+  #carouselExample img{
+    width: 900px;          /* largura fixa */
+    height: 300px;         /* altura fixa */
+    object-fit: cover;     /* recorta proporcionalmente se a foto não tiver 900x300 */
+    margin: 0 auto;        /* centraliza dentro do carousel */
+    display: block;
+  }
